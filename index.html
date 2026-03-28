@@ -1,0 +1,1558 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#050813" />
+  <meta name="description"
+    content="Digital Pixel LK — Sri Lanka's premium online earning discovery platform. Discover, learn, and start earning money online with structured guides, expert strategies, and verified platforms." />
+  <meta name="keywords"
+    content="earn money online, online earning, freelancing, passive income, make money online, Digital Pixel LK, Sri Lanka earning, online jobs" />
+  <meta property="og:title" content="Digital Pixel LK — Online Earning Discovery Platform" />
+  <meta property="og:description"
+    content="Discover the best ways to earn money online. Verified platforms, step-by-step guides, and a community of earners." />
+  <meta property="og:type" content="website" />
+  <title>Digital Pixel LK — Premium Online Earning Discovery Platform</title>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/nav.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+
+  <!-- Preconnect fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Favicon inline SVG -->
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%234f8cff'/><text y='24' x='4' font-size='22'>💰</text></svg>" />
+
+  <style>
+    /* ═══════════════════════════════════════
+       PAGE-SPECIFIC STYLES
+    ═══════════════════════════════════════ */
+
+    /* --- HERO --- */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding-top: var(--nav-height);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 80% 60% at 50% -10%, rgba(79, 140, 255, 0.18) 0%, transparent 70%),
+        radial-gradient(ellipse 50% 50% at 80% 80%, rgba(124, 92, 252, 0.12) 0%, transparent 60%);
+    }
+
+    .hero-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-4xl);
+      align-items: center;
+      position: relative;
+      z-index: 2;
+      padding: var(--space-3xl) 0;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-sm);
+      padding: 7px 14px;
+      background: rgba(79, 140, 255, 0.1);
+      border: 1px solid rgba(79, 140, 255, 0.25);
+      border-radius: var(--radius-full);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--clr-neon);
+      margin-bottom: var(--space-xl);
+    }
+
+    .hero-title {
+      font-size: clamp(2.4rem, 5.5vw, 4.2rem);
+      font-weight: 900;
+      line-height: 1.1;
+      margin-bottom: var(--space-xl);
+      letter-spacing: -0.02em;
+    }
+
+    .hero-sub {
+      font-size: 1.1rem;
+      color: #94a3b8;
+      line-height: 1.75;
+      margin-bottom: var(--space-2xl);
+      max-width: 480px;
+    }
+
+    .hero-cta {
+      display: flex;
+      align-items: center;
+      gap: var(--space-md);
+      flex-wrap: wrap;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: var(--space-2xl);
+      margin-top: var(--space-2xl);
+      padding-top: var(--space-2xl);
+      border-top: 1px solid var(--clr-border);
+    }
+
+    .hero-stat-item {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .hero-stat-value {
+      font-size: 1.6rem;
+      font-weight: 800;
+      font-family: var(--font-display);
+      background: var(--grad-primary);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-stat-label {
+      font-size: 0.78rem;
+      color: #64748b;
+      margin-top: 2px;
+    }
+
+    /* Hero Visual */
+    .hero-visual {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-dashboard {
+      background: rgba(8, 13, 28, 0.9);
+      border: 1px solid rgba(79, 140, 255, 0.25);
+      border-radius: var(--radius-xl);
+      padding: 24px;
+      width: 100%;
+      max-width: 480px;
+      position: relative;
+      box-shadow: 0 40px 100px rgba(0, 0, 0, 0.5), 0 0 60px rgba(79, 140, 255, 0.12);
+      backdrop-filter: blur(20px);
+      animation: float 6s ease-in-out infinite;
+    }
+
+    .hd-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 20px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--clr-border);
+    }
+
+    .hd-dots {
+      display: flex;
+      gap: 6px;
+    }
+
+    .hd-dots span {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+    }
+
+    .hd-dots span:nth-child(1) {
+      background: #ff5f57;
+    }
+
+    .hd-dots span:nth-child(2) {
+      background: #febc2e;
+    }
+
+    .hd-dots span:nth-child(3) {
+      background: #28c840;
+    }
+
+    .hd-earnings-bar {
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+
+    .hd-earn-label {
+      font-size: 0.7rem;
+      color: #64748b;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .hd-earn-value {
+      font-size: 2rem;
+      font-weight: 800;
+      font-family: var(--font-display);
+      color: #39ff14;
+      margin: 4px 0;
+    }
+
+    .hd-earn-sub {
+      font-size: 0.72rem;
+      color: #94a3b8;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .hd-earn-sub .up {
+      color: #39ff14;
+    }
+
+    .hd-methods {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .hd-method {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .hd-method-info {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex: 1;
+    }
+
+    .hd-method-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+      flex-shrink: 0;
+    }
+
+    .hd-method-name {
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+
+    .hd-method-val {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--clr-neon-4);
+      white-space: nowrap;
+    }
+
+    .hd-method-bar {
+      flex: 1;
+      height: 4px;
+      background: rgba(255, 255, 255, 0.06);
+      border-radius: 2px;
+      overflow: hidden;
+    }
+
+    .hd-method-fill {
+      height: 100%;
+      border-radius: 2px;
+    }
+
+    /* Floating cards on dashboard */
+    .fc {
+      position: absolute;
+      background: rgba(8, 13, 28, 0.95);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--clr-border-2);
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+      font-size: 0.78rem;
+      z-index: 10;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+    }
+
+    .fc-1 {
+      top: -20px;
+      right: -30px;
+      animation: float 7s ease-in-out infinite 1s;
+    }
+
+    .fc-2 {
+      bottom: 0px;
+      left: -40px;
+      animation: float 8s ease-in-out infinite 0.5s;
+    }
+
+    @media (max-width: 1024px) {
+      .hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .hero-sub {
+        margin: 0 auto var(--space-2xl);
+      }
+
+      .hero-cta {
+        justify-content: center;
+      }
+
+      .hero-stats {
+        justify-content: center;
+      }
+
+      .hero-visual {
+        margin-top: var(--space-3xl);
+      }
+
+      .fc {
+        display: none;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero-stats {
+        gap: var(--space-xl);
+        flex-wrap: wrap;
+      }
+    }
+
+    /* --- TRUSTED BY --- */
+    .trusted-section {
+      padding: var(--space-2xl) 0;
+      border-top: 1px solid var(--clr-border);
+      border-bottom: 1px solid var(--clr-border);
+    }
+
+    .trusted-label {
+      text-align: center;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: #475569;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: var(--space-xl);
+    }
+
+    .trusted-logos {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-2xl);
+      flex-wrap: wrap;
+    }
+
+    .trusted-logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: #475569;
+      transition: color 0.2s;
+    }
+
+    .trusted-logo:hover {
+      color: #94a3b8;
+    }
+
+    .trusted-logo .logo-icon {
+      font-size: 1.4rem;
+    }
+
+    /* --- CATEGORIES OVERVIEW --- */
+    .cat-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: var(--space-md);
+    }
+
+    .cat-card {
+      background: var(--clr-surface);
+      border: 1px solid var(--clr-border);
+      border-radius: var(--radius-xl);
+      padding: var(--space-xl);
+      transition: var(--transition);
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cat-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: var(--grad-card);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .cat-card:hover::before {
+      opacity: 1;
+    }
+
+    .cat-card:hover {
+      border-color: rgba(79, 140, 255, 0.35);
+      transform: translateY(-6px);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3), 0 0 30px rgba(79, 140, 255, 0.08);
+    }
+
+    .cat-card>* {
+      position: relative;
+      z-index: 1;
+    }
+
+    .cat-card-icon {
+      font-size: 2.2rem;
+      margin-bottom: var(--space-md);
+    }
+
+    .cat-card-title {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: var(--space-sm);
+    }
+
+    .cat-card-count {
+      font-size: 0.78rem;
+      color: #64748b;
+    }
+
+    .cat-card-arrow {
+      position: absolute;
+      bottom: var(--space-lg);
+      right: var(--space-lg);
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: rgba(79, 140, 255, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      opacity: 0;
+      transform: translateX(-8px);
+      transition: var(--transition);
+    }
+
+    .cat-card:hover .cat-card-arrow {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    @media (max-width: 1024px) {
+      .cat-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .cat-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* --- HOW IT WORKS --- */
+    .how-steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: var(--space-xl);
+      position: relative;
+    }
+
+    .how-steps::before {
+      content: '';
+      position: absolute;
+      top: 28px;
+      left: 12%;
+      width: 76%;
+      height: 2px;
+      background: linear-gradient(90deg, var(--clr-neon), var(--clr-neon-2), var(--clr-neon-3));
+      opacity: 0.25;
+    }
+
+    .how-step {
+      text-align: center;
+      position: relative;
+    }
+
+    .how-step-num {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: var(--grad-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      font-weight: 800;
+      font-family: var(--font-display);
+      margin: 0 auto var(--space-lg);
+      box-shadow: 0 0 30px rgba(79, 140, 255, 0.4);
+      position: relative;
+      z-index: 1;
+    }
+
+    .how-step h3 {
+      font-size: 1rem;
+      margin-bottom: var(--space-sm);
+    }
+
+    .how-step p {
+      font-size: 0.875rem;
+      color: #64748b;
+    }
+
+    @media (max-width: 768px) {
+      .how-steps {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .how-steps::before {
+        display: none;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .how-steps {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* --- FEATURED METHODS --- */
+    .method-tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: var(--space-2xl);
+      justify-content: center;
+    }
+
+    .method-tab {
+      padding: 8px 20px;
+      border-radius: var(--radius-full);
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #64748b;
+      background: var(--clr-surface);
+      border: 1px solid var(--clr-border);
+      cursor: pointer;
+      transition: var(--transition-fast);
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .method-tab:hover {
+      color: #e2e8f0;
+      border-color: var(--clr-border-2);
+    }
+
+    .method-tab.active {
+      background: var(--grad-primary);
+      color: #fff;
+      border-color: transparent;
+      box-shadow: 0 4px 20px rgba(79, 140, 255, 0.35);
+    }
+
+    .methods-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--space-xl);
+    }
+
+    @media (max-width: 1024px) {
+      .methods-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .methods-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* --- TESTIMONIALS --- */
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--space-xl);
+    }
+
+    .testimonial-card {
+      background: var(--clr-surface);
+      border: 1px solid var(--clr-border);
+      border-radius: var(--radius-xl);
+      padding: var(--space-xl);
+      transition: var(--transition);
+    }
+
+    .testimonial-card:hover {
+      border-color: rgba(79, 140, 255, 0.25);
+      transform: translateY(-4px);
+    }
+
+    .testimonial-quote {
+      font-size: 2rem;
+      color: var(--clr-neon);
+      line-height: 1;
+      margin-bottom: var(--space-md);
+    }
+
+    .testimonial-text {
+      font-size: 0.9rem;
+      color: #94a3b8;
+      line-height: 1.75;
+      margin-bottom: var(--space-xl);
+    }
+
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: var(--space-md);
+    }
+
+    .testimonial-name {
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    .testimonial-role {
+      font-size: 0.75rem;
+      color: #64748b;
+    }
+
+    @media (max-width: 1024px) {
+      .testimonials-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .testimonials-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* --- CTA SECTION --- */
+    .cta-section {
+      background: linear-gradient(135deg, rgba(79, 140, 255, 0.12) 0%, rgba(124, 92, 252, 0.12) 100%);
+      border: 1px solid rgba(79, 140, 255, 0.2);
+      border-radius: var(--radius-xl);
+      padding: var(--space-4xl);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-section::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(79, 140, 255, 0.15) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .cta-title {
+      font-size: clamp(1.75rem, 4vw, 3rem);
+      margin-bottom: var(--space-lg);
+    }
+
+    .cta-sub {
+      font-size: 1.05rem;
+      color: #94a3b8;
+      margin-bottom: var(--space-2xl);
+      max-width: 500px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .cta-actions {
+      display: flex;
+      justify-content: center;
+      gap: var(--space-md);
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 480px) {
+      .cta-section {
+        padding: var(--space-2xl);
+      }
+    }
+
+    /* --- FOOTER --- */
+    footer {
+      border-top: 1px solid var(--clr-border);
+      padding: var(--space-3xl) 0 var(--space-2xl);
+      position: relative;
+      z-index: 1;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: var(--space-3xl);
+      margin-bottom: var(--space-2xl);
+    }
+
+    .footer-brand {
+      display: block;
+    }
+
+    .footer-brand p {
+      font-size: 0.875rem;
+      color: #64748b;
+      margin-top: var(--space-md);
+      line-height: 1.75;
+      max-width: 280px;
+    }
+
+    .footer-socials {
+      display: flex;
+      gap: var(--space-sm);
+      margin-top: var(--space-lg);
+    }
+
+    .social-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: var(--radius-md);
+      background: var(--clr-surface);
+      border: 1px solid var(--clr-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      color: #64748b;
+      transition: var(--transition-fast);
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .social-btn:hover {
+      background: rgba(79, 140, 255, 0.1);
+      border-color: var(--clr-neon);
+      color: var(--clr-neon);
+      transform: translateY(-2px);
+    }
+
+    .footer-col-title {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #94a3b8;
+      margin-bottom: var(--space-lg);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-link {
+      font-size: 0.875rem;
+      color: #64748b;
+      transition: color 0.2s ease;
+    }
+
+    .footer-link:hover {
+      color: var(--clr-neon);
+    }
+
+    .footer-bottom {
+      padding-top: var(--space-xl);
+      border-top: 1px solid var(--clr-border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+      flex-wrap: wrap;
+    }
+
+    .footer-bottom-text {
+      font-size: 0.78rem;
+      color: #475569;
+    }
+
+    .footer-bottom-links {
+      display: flex;
+      gap: var(--space-lg);
+    }
+
+    .footer-bottom-link {
+      font-size: 0.78rem;
+      color: #475569;
+      transition: color 0.2s;
+    }
+
+    .footer-bottom-link:hover {
+      color: var(--clr-neon);
+    }
+
+    @media (max-width: 1024px) {
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-2xl);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+
+    /* --- FEATURES BAR --- */
+    .features-bar {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1px;
+      background: var(--clr-border);
+      border: 1px solid var(--clr-border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+    }
+
+    .features-bar-item {
+      background: var(--clr-bg);
+      padding: var(--space-xl);
+      display: flex;
+      align-items: center;
+      gap: var(--space-md);
+      transition: background 0.2s ease;
+    }
+
+    .features-bar-item:hover {
+      background: rgba(79, 140, 255, 0.04);
+    }
+
+    .features-bar-icon {
+      font-size: 1.5rem;
+      flex-shrink: 0;
+    }
+
+    .features-bar-text {
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .features-bar-sub {
+      font-size: 0.75rem;
+      color: #64748b;
+      margin-top: 2px;
+    }
+
+    @media (max-width: 900px) {
+      .features-bar {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .features-bar {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* ── AD PLACEHOLDER ── */
+    .ad-slot {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px dashed rgba(255, 255, 255, 0.1);
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #2d3748;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-weight: 600;
+      min-height: 90px;
+    }
+
+    /* ── HERO BRAND NAME ── */
+    @keyframes slideUpFade {
+      0% {
+        opacity: 0;
+        transform: translateY(32px);
+      }
+
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes shimmerText {
+      0% {
+        background-position: -200% center;
+      }
+
+      100% {
+        background-position: 200% center;
+      }
+    }
+
+    .hero-brand-name {
+      font-family: 'Inter', 'Montserrat', sans-serif;
+      font-size: clamp(2.8rem, 6vw, 5rem);
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      line-height: 1;
+      margin-bottom: var(--space-lg);
+      background: linear-gradient(110deg,
+          #ffffff 20%,
+          #4f8cff 40%,
+          #a78bfa 55%,
+          #39ff14 70%,
+          #ffffff 85%);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation:
+        slideUpFade 0.9s cubic-bezier(0.22, 1, 0.36, 1) both,
+        shimmerText 4s linear 1s infinite;
+      text-shadow: none;
+      filter: drop-shadow(0 0 28px rgba(79, 140, 255, 0.45));
+      will-change: transform, opacity;
+    }
+
+    .hero-brand-sub {
+      display: inline-block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.35);
+      margin-bottom: var(--space-xl);
+      animation: slideUpFade 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.15s both;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Background elements -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="orb orb-1" aria-hidden="true"></div>
+  <div class="orb orb-2" aria-hidden="true"></div>
+  <div class="orb orb-3" aria-hidden="true"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <div class="nav-inner">
+        <!-- Logo -->
+        <a href="#" class="nav-logo" id="logo-link" aria-label="Digital Pixel LK Home" data-page="home">
+          <img src="images/logo.png" alt="Digital Pixel LK" style="height:38px;width:auto;object-fit:contain;" />
+        </a>
+
+        <!-- Desktop Nav Links -->
+        <ul class="nav-links" role="list">
+          <li><a href="#" class="nav-link active" data-page="home" id="nav-home">Home</a></li>
+          <li><a href="#" class="nav-link" data-page="discover" id="nav-discover">Discover</a></li>
+          <li><a href="#" class="nav-link" data-page="categories" id="nav-categories">Categories</a></li>
+          <li><a href="#" class="nav-link" data-page="guides" id="nav-guides">Guides</a></li>
+          <li><a href="#" class="nav-link" data-page="about" id="nav-about">About</a></li>
+          <li><a href="#" class="nav-link" data-page="contact" id="nav-contact">Contact</a></li>
+        </ul>
+
+        <!-- Nav Right -->
+        <div class="nav-right">
+          <!-- Language Switcher -->
+          <button class="lang-switch" id="lang-btn" aria-label="Switch language">
+            🌐 <span id="lang-label">EN</span>
+          </button>
+
+          <a href="#" class="btn btn-ghost btn-sm" data-page="login" id="nav-login">Log In</a>
+          <a href="#" class="btn btn-primary btn-sm" data-page="signup" id="nav-signup">Get Started</a>
+
+          <!-- Hamburger -->
+          <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="nav-mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation">
+    <ul class="nav-mobile-links" role="list">
+      <li><a href="#" class="nav-mobile-link" data-page="home">🏠 Home</a></li>
+      <li><a href="#" class="nav-mobile-link" data-page="discover">🔍 Discover</a></li>
+      <li><a href="#" class="nav-mobile-link" data-page="categories">📂 Categories</a></li>
+      <li><a href="#" class="nav-mobile-link" data-page="guides">📘 Guides</a></li>
+      <li><a href="#" class="nav-mobile-link" data-page="dashboard">📊 Dashboard</a></li>
+      <li><a href="#" class="nav-mobile-link" data-page="about">ℹ️ About</a></li>
+      <li><a href="#" class="nav-mobile-link" data-page="contact">📞 Contact</a></li>
+    </ul>
+    <div class="nav-mobile-actions">
+      <a href="#" class="btn btn-ghost w-full" data-page="login">Log In</a>
+      <a href="#" class="btn btn-primary w-full" data-page="signup">Get Started Free</a>
+    </div>
+  </div>
+
+  <!-- ===== MAIN CONTENT PAGES ===== -->
+  <main id="main-content">
+
+    <!-- ═══════════════════════════════════════
+       PAGE: HOME
+  ═══════════════════════════════════════ -->
+    <div class="page active" id="page-home">
+
+      <!-- HERO -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container">
+          <div class="hero-content">
+            <!-- Left -->
+            <div class="hero-left">
+              <div class="hero-eyebrow">
+                <div class="neon-dot"></div>
+                #1 Online Earning Platform — Sri Lanka
+              </div>
+
+              <!-- BRAND NAME -->
+              <div class="hero-brand-name" aria-label="Digital Pixel LK">Digital Pixel <span
+                  style="-webkit-text-fill-color:transparent;background:linear-gradient(90deg,#4f8cff,#a78bfa);-webkit-background-clip:text;background-clip:text;">LK</span>
+              </div>
+              <div class="hero-brand-sub">Discover · Learn · Earn</div>
+
+              <h1 class="hero-title" id="hero-title">
+                Discover, Learn &<br>
+                <span class="gradient-text">Start Earning</span><br>
+                Online Today
+              </h1>
+              <p class="hero-sub">
+                Digital Pixel LK gives you verified, step-by-step guides to 50+ ways of making money online — from
+                freelancing to mobile apps, YouTube to crypto — all in one place.
+              </p>
+              <div class="hero-cta">
+                <a href="#" class="btn btn-primary btn-lg" data-page="signup" id="hero-cta-primary">
+                  🚀 Start Earning Free
+                </a>
+                <a href="#" class="btn btn-ghost btn-lg" data-page="discover" id="hero-cta-secondary">
+                  Explore Methods →
+                </a>
+              </div>
+              <div class="hero-stats">
+                <div class="hero-stat-item">
+                  <div class="hero-stat-value">50+</div>
+                  <div class="hero-stat-label">Earning Methods</div>
+                </div>
+                <div class="hero-stat-item">
+                  <div class="hero-stat-value">12K+</div>
+                  <div class="hero-stat-label">Active Members</div>
+                </div>
+                <div class="hero-stat-item">
+                  <div class="hero-stat-value">$2M+</div>
+                  <div class="hero-stat-label">Members Earned</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right — Hero Dashboard Mockup -->
+            <div class="hero-visual">
+              <div class="hero-dashboard" role="img" aria-label="Dashboard preview">
+                <div class="hd-header">
+                  <div class="hd-dots">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <span style="font-size:0.72rem;color:#475569;">📊 Digital Pixel LK Dashboard</span>
+                  <div class="badge badge-green" style="font-size:0.6rem;">● LIVE</div>
+                </div>
+
+                <div class="hd-earnings-bar">
+                  <div class="hd-earn-label">This Month's Earnings</div>
+                  <div class="hd-earn-value">$847.50</div>
+                  <div class="hd-earn-sub">
+                    <span class="up">↑ +24.8%</span> vs last month
+                  </div>
+                </div>
+
+                <div class="hd-methods">
+                  <div class="hd-method">
+                    <div class="hd-method-info">
+                      <div class="hd-method-icon" style="background:rgba(79,140,255,0.15);">💼</div>
+                      <div class="hd-method-name">Freelancing</div>
+                    </div>
+                    <div class="hd-method-bar">
+                      <div class="hd-method-fill" style="width:78%;background:linear-gradient(90deg,#4f8cff,#7c5cfc);">
+                      </div>
+                    </div>
+                    <div class="hd-method-val">$420</div>
+                  </div>
+                  <div class="hd-method">
+                    <div class="hd-method-info">
+                      <div class="hd-method-icon" style="background:rgba(255,0,0,0.15);">▶️</div>
+                      <div class="hd-method-name">YouTube</div>
+                    </div>
+                    <div class="hd-method-bar">
+                      <div class="hd-method-fill" style="width:45%;background:linear-gradient(90deg,#ff6b35,#ff8c42);">
+                      </div>
+                    </div>
+                    <div class="hd-method-val">$210</div>
+                  </div>
+                  <div class="hd-method">
+                    <div class="hd-method-info">
+                      <div class="hd-method-icon" style="background:rgba(57,255,20,0.1);">📱</div>
+                      <div class="hd-method-name">Mobile Apps</div>
+                    </div>
+                    <div class="hd-method-bar">
+                      <div class="hd-method-fill" style="width:30%;background:linear-gradient(90deg,#39ff14,#00e5ff);">
+                      </div>
+                    </div>
+                    <div class="hd-method-val">$148</div>
+                  </div>
+                  <div class="hd-method">
+                    <div class="hd-method-info">
+                      <div class="hd-method-icon" style="background:rgba(255,215,0,0.1);">✍️</div>
+                      <div class="hd-method-name">Writing</div>
+                    </div>
+                    <div class="hd-method-bar">
+                      <div class="hd-method-fill" style="width:18%;background:linear-gradient(90deg,#ffd700,#ff8c00);">
+                      </div>
+                    </div>
+                    <div class="hd-method-val">$69.50</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Floating Cards -->
+              <div class="fc fc-1">
+                <div style="color:#39ff14;font-weight:700;font-size:0.9rem;">+$127 💸</div>
+                <div style="color:#64748b;font-size:0.68rem;margin-top:2px;">Just deposited</div>
+              </div>
+              <div class="fc fc-2">
+                <div style="display:flex;align-items:center;gap:8px;">
+                  <div
+                    style="width:28px;height:28px;background:var(--grad-primary);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:0.8rem;">
+                    🎯</div>
+                  <div>
+                    <div style="font-weight:600;">Goal Reached!</div>
+                    <div style="color:#64748b;font-size:0.68rem;">$500/mo milestone</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- AD SLOT (Top) -->
+      <div class="container section-sm">
+        <div class="ad-slot" aria-label="Advertisement">Advertisement</div>
+      </div>
+
+      <!-- TRUSTED BY -->
+      <section class="trusted-section" aria-label="Trusted platforms">
+        <div class="container">
+          <p class="trusted-label">Verified earning platforms included</p>
+          <div class="trusted-logos">
+            <div class="trusted-logo"><span class="logo-icon">💼</span> Fiverr</div>
+            <div class="trusted-logo"><span class="logo-icon">🌍</span> Upwork</div>
+            <div class="trusted-logo"><span class="logo-icon">📋</span> Clickworker</div>
+            <div class="trusted-logo"><span class="logo-icon">🤖</span> Remotasks</div>
+            <div class="trusted-logo"><span class="logo-icon">▶️</span> YouTube</div>
+            <div class="trusted-logo"><span class="logo-icon">📘</span> Facebook</div>
+            <div class="trusted-logo"><span class="logo-icon">📦</span> Shopify</div>
+            <div class="trusted-logo"><span class="logo-icon">✍️</span> Amazon KDP</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BENEFITS BAR -->
+      <section class="section-sm" aria-label="Key features">
+        <div class="container">
+          <div class="features-bar reveal">
+            <div class="features-bar-item">
+              <div class="features-bar-icon">✅</div>
+              <div>
+                <div class="features-bar-text">Verified Methods</div>
+                <div class="features-bar-sub">All platforms tested &amp; confirmed</div>
+              </div>
+            </div>
+            <div class="features-bar-item">
+              <div class="features-bar-icon">📘</div>
+              <div>
+                <div class="features-bar-text">Step-by-Step Guides</div>
+                <div class="features-bar-sub">Beginner-friendly tutorials</div>
+              </div>
+            </div>
+            <div class="features-bar-item">
+              <div class="features-bar-icon">🌍</div>
+              <div>
+                <div class="features-bar-text">Sri Lanka Optimized</div>
+                <div class="features-bar-sub">Local withdrawal methods included</div>
+              </div>
+            </div>
+            <div class="features-bar-item">
+              <div class="features-bar-icon">🔄</div>
+              <div>
+                <div class="features-bar-text">Updated Weekly</div>
+                <div class="features-bar-sub">Always fresh &amp; accurate info</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CATEGORIES -->
+      <section class="section" aria-labelledby="cats-title">
+        <div class="container">
+          <div class="section-header reveal">
+            <div class="section-label">🗂️ Categories</div>
+            <h2 id="cats-title">Explore Every Way to <span class="gradient-text">Earn Online</span></h2>
+            <p>From quick mobile tasks to full-scale online businesses — we've got every method covered with detailed
+              guides.</p>
+          </div>
+
+          <div class="cat-grid reveal">
+            <div class="cat-card" data-page="categories" id="cat-jobs" onclick="navigateTo('categories')">
+              <div class="cat-card-icon">💼</div>
+              <div class="cat-card-title">Online Jobs</div>
+              <div class="cat-card-count">Foreign &amp; Local Projects · 8 platforms</div>
+              <div class="cat-card-arrow">→</div>
+            </div>
+            <div class="cat-card" onclick="navigateTo('categories')">
+              <div class="cat-card-icon">📱</div>
+              <div class="cat-card-title">Mobile App Earnings</div>
+              <div class="cat-card-count">ClipClaps, Sweatcoin, Toloka · 4 apps</div>
+              <div class="cat-card-arrow">→</div>
+            </div>
+            <div class="cat-card" onclick="navigateTo('categories')">
+              <div class="cat-card-icon">📘</div>
+              <div class="cat-card-title">Social Media Earning</div>
+              <div class="cat-card-count">Facebook &amp; YouTube · 6 methods</div>
+              <div class="cat-card-arrow">→</div>
+            </div>
+            <div class="cat-card" onclick="navigateTo('categories')">
+              <div class="cat-card-icon">🛒</div>
+              <div class="cat-card-title">Online Business</div>
+              <div class="cat-card-count">Dropshipping, Freelance · 5 methods</div>
+              <div class="cat-card-arrow">→</div>
+            </div>
+            <div class="cat-card" onclick="navigateTo('categories')">
+              <div class="cat-card-icon">🌐</div>
+              <div class="cat-card-title">Google Earning</div>
+              <div class="cat-card-count">AdSense, Maps, Blogging · 5 tools</div>
+              <div class="cat-card-arrow">→</div>
+            </div>
+            <div class="cat-card" onclick="navigateTo('categories')">
+              <div class="cat-card-icon">📋</div>
+              <div class="cat-card-title">Data Submission Jobs</div>
+              <div class="cat-card-count">Form filling, micro tasks · 3 platforms</div>
+              <div class="cat-card-arrow">→</div>
+            </div>
+            <div class="cat-card" onclick="navigateTo('categories')">
+              <div class="cat-card-icon">✍️</div>
+              <div class="cat-card-title">Writing Income</div>
+              <div class="cat-card-count">Articles, Copywriting, eBooks · 7 ways</div>
+              <div class="cat-card-arrow">→</div>
+            </div>
+            <div class="cat-card" onclick="navigateTo('categories')"
+              style="background:linear-gradient(135deg,rgba(79,140,255,0.1),rgba(124,92,252,0.1));border-color:rgba(79,140,255,0.3);">
+              <div class="cat-card-icon">🚀</div>
+              <div class="cat-card-title">View All Categories</div>
+              <div class="cat-card-count">50+ verified earning methods</div>
+              <div class="cat-card-arrow">→</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOW IT WORKS -->
+      <section class="section" style="background:linear-gradient(180deg,transparent,rgba(79,140,255,0.04),transparent);"
+        aria-labelledby="how-title">
+        <div class="container">
+          <div class="section-header reveal">
+            <div class="section-label">⚡ How It Works</div>
+            <h2 id="how-title">Start Earning in <span class="gradient-text">4 Simple Steps</span></h2>
+            <p>Our platform makes it easy to go from zero to earning — no experience required.</p>
+          </div>
+          <div class="how-steps reveal">
+            <div class="how-step">
+              <div class="how-step-num">1</div>
+              <h3>Create Your Account</h3>
+              <p>Sign up free in 60 seconds. No credit card required.</p>
+            </div>
+            <div class="how-step">
+              <div class="how-step-num">2</div>
+              <h3>Explore Categories</h3>
+              <p>Browse 50+ verified online earning methods.</p>
+            </div>
+            <div class="how-step">
+              <div class="how-step-num">3</div>
+              <h3>Follow the Guide</h3>
+              <p>Step-by-step instructions help you start earning fast.</p>
+            </div>
+            <div class="how-step">
+              <div class="how-step-num">4</div>
+              <h3>Track &amp; Grow</h3>
+              <p>Monitor your progress and scale your income.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURED METHODS PREVIEW -->
+      <section class="section" aria-labelledby="methods-title">
+        <div class="container">
+          <div class="section-header reveal">
+            <div class="section-label">⭐ Top Methods</div>
+            <h2 id="methods-title">Highest Earning <span class="gradient-text">Opportunities</span></h2>
+            <p>Curated list of the best online earning methods verified by our team.</p>
+          </div>
+
+          <div class="method-tabs reveal" role="tablist">
+            <button class="method-tab active" role="tab" data-filter="all">All</button>
+            <button class="method-tab" role="tab" data-filter="freelance">Freelancing</button>
+            <button class="method-tab" role="tab" data-filter="mobile">Mobile Apps</button>
+            <button class="method-tab" role="tab" data-filter="social">Social Media</button>
+            <button class="method-tab" role="tab" data-filter="writing">Writing</button>
+          </div>
+
+          <div class="methods-grid" id="home-methods-grid">
+            <!-- Method cards rendered by JS -->
+          </div>
+
+          <div class="text-center mt-xl reveal">
+            <a href="#" class="btn btn-outline btn-lg" data-page="discover" onclick="navigateTo('discover')">
+              View All 50+ Methods →
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- TESTIMONIALS -->
+      <section class="section" style="background:linear-gradient(180deg,transparent,rgba(124,92,252,0.04),transparent);"
+        aria-labelledby="testimonials-title">
+        <div class="container">
+          <div class="section-header reveal">
+            <div class="section-label">💬 Success Stories</div>
+            <h2 id="testimonials-title">Real People, Real <span class="gradient-text">Results</span></h2>
+            <p>Hear from members who transformed their income using Digital Pixel LK.</p>
+          </div>
+          <div class="testimonials-grid">
+            <div class="testimonial-card reveal">
+              <div class="testimonial-quote">"</div>
+              <p class="testimonial-text">I started with Clickworker while studying A/L. Within 3 months I was earning
+                Rs. 30,000+ per month doing data entry tasks from home.</p>
+              <div class="testimonial-author">
+                <div class="avatar-placeholder">KS</div>
+                <div>
+                  <div class="testimonial-name">Kasun Sandaruwan</div>
+                  <div class="testimonial-role">Data Entry &amp; Micro Tasks · Colombo</div>
+                </div>
+              </div>
+              <div class="stars mt-md">★★★★★</div>
+            </div>
+            <div class="testimonial-card reveal">
+              <div class="testimonial-quote">"</div>
+              <p class="testimonial-text">Digital Pixel LK's YouTube guide helped me get monetized in under 6 months.
+                Now I earn $300–$500 monthly from ad revenue alone.</p>
+              <div class="testimonial-author">
+                <div class="avatar-placeholder" style="background:linear-gradient(135deg,#7c5cfc,#00e5ff);">NF</div>
+                <div>
+                  <div class="testimonial-name">Nadeera Fernando</div>
+                  <div class="testimonial-role">YouTube Creator · Kandy</div>
+                </div>
+              </div>
+              <div class="stars mt-md">★★★★★</div>
+            </div>
+            <div class="testimonial-card reveal">
+              <div class="testimonial-quote">"</div>
+              <p class="testimonial-text">The Fiverr freelancing guide was exactly what I needed. Landed my first $200
+                gig within 2 weeks of following the steps!</p>
+              <div class="testimonial-author">
+                <div class="avatar-placeholder" style="background:linear-gradient(135deg,#ff6b35,#ffd700);">DP</div>
+                <div>
+                  <div class="testimonial-name">Dilshan Perera</div>
+                  <div class="testimonial-role">Freelance Designer · Galle</div>
+                </div>
+              </div>
+              <div class="stars mt-md">★★★★★</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="section" aria-labelledby="cta-title">
+        <div class="container">
+          <div class="cta-section reveal">
+            <div class="section-label" style="margin:0 auto var(--space-lg);">🎯 Ready to Start?</div>
+            <h2 class="cta-title" id="cta-title">Your Earning Journey<br>Starts <span class="gradient-text">Right
+                Now</span></h2>
+            <p class="cta-sub">Join 12,000+ members who are already earning online. No experience needed — just follow
+              the guides.</p>
+            <div class="cta-actions">
+              <a href="#" class="btn btn-primary btn-lg" data-page="signup" onclick="navigateTo('signup')">🚀 Start Free
+                Today</a>
+              <a href="#" class="btn btn-outline btn-lg" data-page="pricing" onclick="navigateTo('pricing')">💎 View Pro
+                Plans</a>
+            </div>
+            <p style="margin-top:var(--space-lg);font-size:0.8rem;color:#475569;">✓ Free tier available &nbsp; ✓ Cancel
+              anytime &nbsp; ✓ No credit card required</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- AD SLOT (Bottom) -->
+      <div class="container">
+        <div class="ad-slot mb-xl" aria-label="Advertisement">Advertisement</div>
+      </div>
+
+    </div>
+    <!-- END: PAGE HOME -->
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <a href="#" class="nav-logo" data-page="home" style="margin-bottom:var(--space-md);display:inline-flex;">
+            <img src="images/logo.png" alt="Digital Pixel LK" style="height:36px;width:auto;object-fit:contain;" />
+          </a>
+          <p>Sri Lanka's #1 online earning discovery platform. Verified guides, step-by-step tutorials, and local
+            withdrawal methods for every earning opportunity.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-btn" aria-label="Facebook">📘</a>
+            <a href="#" class="social-btn" aria-label="YouTube">▶️</a>
+            <a href="#" class="social-btn" aria-label="Instagram">📸</a>
+            <a href="mailto:digitalpixellk@gmail.com" class="social-btn" aria-label="Email">📧</a>
+          </div>
+        </div>
+
+        <!-- Platform -->
+        <div>
+          <div class="footer-col-title">Platform</div>
+          <ul class="footer-links">
+            <li><a href="#" class="footer-link" data-page="discover">Discover Methods</a></li>
+            <li><a href="#" class="footer-link" data-page="categories">Categories</a></li>
+            <li><a href="#" class="footer-link" data-page="guides">Step-by-Step Guides</a></li>
+            <li><a href="#" class="footer-link" data-page="dashboard">My Dashboard</a></li>
+            <li><a href="#" class="footer-link" data-page="pricing">Pricing Plans</a></li>
+          </ul>
+        </div>
+
+        <!-- Earning Methods -->
+        <div>
+          <div class="footer-col-title">Earn Online</div>
+          <ul class="footer-links">
+            <li><a href="#" class="footer-link" onclick="navigateTo('categories')">Freelancing</a></li>
+            <li><a href="#" class="footer-link" onclick="navigateTo('categories')">YouTube &amp; Facebook</a></li>
+            <li><a href="#" class="footer-link" onclick="navigateTo('categories')">Mobile App Earning</a></li>
+            <li><a href="#" class="footer-link" onclick="navigateTo('categories')">Google AdSense</a></li>
+            <li><a href="#" class="footer-link" onclick="navigateTo('categories')">Writing &amp; eBooks</a></li>
+          </ul>
+        </div>
+
+        <!-- Company -->
+        <div>
+          <div class="footer-col-title">Company</div>
+          <ul class="footer-links">
+            <li><a href="#" class="footer-link" data-page="about">About Us</a></li>
+            <li><a href="#" class="footer-link" data-page="contact">Contact</a></li>
+            <li><a href="#" class="footer-link">Privacy Policy</a></li>
+            <li><a href="#" class="footer-link">Terms of Service</a></li>
+            <li><a href="mailto:digitalpixellk@gmail.com" class="footer-link">digitalpixellk@gmail.com</a></li>
+            <li><a href="tel:0764768827" class="footer-link">0764768827</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom">
+        <div class="footer-bottom-text">© 2024 Digital Pixel LK. All rights reserved. Built with ❤️ for Sri Lanka.</div>
+        <div class="footer-bottom-links">
+          <a href="#" class="footer-bottom-link">Privacy</a>
+          <a href="#" class="footer-bottom-link">Terms</a>
+          <a href="#" class="footer-bottom-link" data-page="contact">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Nav -->
+  <nav class="mobile-bottom-nav" aria-label="Mobile bottom navigation">
+    <ul role="list">
+      <li><a href="#" class="active" data-page="home" id="mob-home">
+          <span class="nav-icon">🏠</span>Home
+        </a></li>
+      <li><a href="#" data-page="discover" id="mob-discover">
+          <span class="nav-icon">🔍</span>Discover
+        </a></li>
+      <li><a href="#" data-page="categories" id="mob-cats">
+          <span class="nav-icon">📂</span>Categories
+        </a></li>
+      <li><a href="#" data-page="dashboard" id="mob-dash">
+          <span class="nav-icon">📊</span>Dashboard
+        </a></li>
+      <li><a href="#" data-page="pricing" id="mob-pricing">
+          <span class="nav-icon">💎</span>Pricing
+        </a></li>
+    </ul>
+  </nav>
+
+  <!-- Toast Container -->
+  <div id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Language Modal -->
+  <div class="modal-backdrop" id="lang-modal">
+    <div class="modal">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:var(--space-xl);">
+        <h3>🌐 Select Language</h3>
+        <button onclick="closeLangModal()" style="color:#64748b;font-size:1.5rem;line-height:1;">×</button>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-sm);">
+        <button class="btn btn-ghost" onclick="setLang('en')" id="lang-en"
+          style="justify-content:flex-start;gap:12px;">🇬🇧 English</button>
+        <button class="btn btn-ghost" onclick="setLang('si')" id="lang-si"
+          style="justify-content:flex-start;gap:12px;">🇱🇰 සිංහල</button>
+        <button class="btn btn-ghost" onclick="setLang('ta')" id="lang-ta"
+          style="justify-content:flex-start;gap:12px;">🇮🇳 தமிழ்</button>
+        <button class="btn btn-ghost" onclick="setLang('ar')" id="lang-ar"
+          style="justify-content:flex-start;gap:12px;">🇸🇦 العربية</button>
+      </div>
+      <p style="margin-top:var(--space-lg);font-size:0.78rem;color:#475569;">* Full multi-language support coming soon.
+        Currently in English.</p>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages1.js"></script>
+  <script src="js/pages2.js"></script>
+</body>
+
+</html>
